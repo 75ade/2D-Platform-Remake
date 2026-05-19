@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &73973367817341776
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1083968679152658196}
+  - component: {fileID: 8307316370575416331}
+  m_Layer: 0
+  m_Name: AudioManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1083968679152658196
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 73973367817341776}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8307316370575416331
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 73973367817341776}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 85f470599eefa8440a4ace60cf0d1aa7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AudioManager
+  coinPickUpClip: {fileID: 8300000, guid: d43ba70ec38b91c42a29bfefba8f2330, type: 3}
+  coinPickUpVolume: 0.6
+  attackClip: {fileID: 8300000, guid: 09fa0ee74c340954d94f36a1a7c3022d, type: 3}
+  attackVolume: 0.7
+  arrowHitEnemySFX: {fileID: 8300000, guid: 63b20369d972ddf4fa5b99b56ec422a5, type: 3}
+  arrowHitEnemyVolume: 0.6
+  arrowHitPlatformSFX: {fileID: 8300000, guid: 1d59fa213b9e7ae489e518457eea8de8, type: 3}
+  arrowHitPlatformVolume: 0.6
+  healthRegenSFX: {fileID: 8300000, guid: 6338874a05fbf56429a134a670726a67, type: 3}
+  healthRegenVolume: 0.25

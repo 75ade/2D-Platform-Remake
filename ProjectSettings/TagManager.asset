@@ -1,0 +1,76 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - Platform
+  - Ladder
+  - Arrow
+  - Enemy
+  - Coin
+  - Hazards
+  - Door
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Ground
+  - Player
+  - Background
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Background
+    uniqueID: 956714651
+    locked: 0
+  - name: Platform
+    uniqueID: 2993699079
+    locked: 0
+  - name: Hazards
+    uniqueID: 4255952977
+    locked: 0
+  - name: Climb
+    uniqueID: 1429625333
+    locked: 0
+  - name: Enemy
+    uniqueID: 3598618483
+    locked: 0
+  - name: Pickups
+    uniqueID: 1761831305
+    locked: 0
+  - name: Player
+    uniqueID: 28486581
+    locked: 0
+  - name: Portal
+    uniqueID: 3774683877
+    locked: 0
+  m_RenderingLayers:
+  - Default
